@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090509">
+<title>3 Months of Us ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#3b0718 0,#170711 42%,#050407 100%);color:#fff;font-family:Georgia,"Noto Serif Devanagari",serif;display:flex;align-items:center;justify-content:center;text-align:center;overflow-x:hidden}
+.card{width:min(92%,520px);padding:34px 24px 42px;margin:24px auto;border:1px solid #9d284b;border-radius:26px;background:linear-gradient(160deg,rgba(40,8,22,.92),rgba(8,5,10,.94));box-shadow:0 0 35px #9d174455}
+.small{letter-spacing:3px;color:#ff9ab5;font:12px Arial,sans-serif;text-transform:uppercase}
+h1{font-size:clamp(30px,8vw,48px);color:#ffb5c9;text-shadow:0 0 18px #ff356e;margin:16px 0}
+.date{color:#ffc4d3;font:14px Arial,sans-serif;letter-spacing:2px}
+.heart{font-size:34px;animation:pulse 1.5s infinite;margin:18px}
+p{font-size:19px;line-height:1.9;color:#f8e8ed}
+.divider{color:#ff668f;font-size:24px;margin:18px}
+button{background:#a91543;color:white;border:1px solid #ff9ab5;border-radius:30px;padding:13px 24px;font-size:16px;cursor:pointer;box-shadow:0 0 18px #bd174b66}
+#letter{display:none;margin-top:25px;animation:fade .9s ease}
+.final{margin-top:32px;padding-top:24px;border-top:1px solid #76213e}
+.final strong{display:block;font: bold 42px Arial,sans-serif;color:#ff789f;text-shadow:0 0 18px #ff285f}
+.final span{display:block;margin-top:10px;font: bold 17px Arial,sans-serif;letter-spacing:3px;color:#ffe0e9}
+@keyframes pulse{50%{transform:scale(1.2)}}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.float{position:fixed;bottom:-30px;color:#ff7098;opacity:.55;animation:rise 8s linear infinite;pointer-events:none}
+@keyframes rise{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="small">A little surprise, just for you</div>
+  <div class="heart">❤️</div>
+  <h1>Hey Bayko...</h1>
+  <div class="date">16 • 12 • 2026</div>
+  <div class="divider">♡ ✦ ♡</div>
+  <h2 style="color:#ffd1de;font-weight:normal">आपल्या नात्याला ३ महिने पूर्ण! 🥹</h2>
+  <p>तुझ्यासाठी एक छोटंसं सरप्राइज आहे…</p>
+  <button onclick="document.getElementById('letter').style.display='block';this.style.display='none'">माझं पत्र उघड ❤️</button>
+  <section id="letter">
+    <p>माझ्या प्रिय बायको… ❤️</p>
+    <p>आज आपल्या नात्याला ३ महिने पूर्ण झालेत. या तीन महिन्यांत हसणं, रुसणं, थोडी भांडणं आणि खूप साऱ्या आठवणी — हे सगळं माझ्यासाठी खूप खास आहे.</p>
+    <p>मला तुझ्यासोबत असेच छोटे छोटे क्षण जगायचे आहेत. कितीही गैरसमज झाले, तरी एकमेकांना समजून घेत आपली साथ अशीच जपायची आहे.</p>
+    <p>तू माझ्यासाठी खूप खास आहेस. आपल्या नात्यात प्रेम, विश्वास आणि आपलेपणा असाच कायम राहो. ❤️🧿</p>
+    <p><b>३ महिन्यांच्या खूप साऱ्या शुभेच्छा, माझ्या बायको! 🫶🏻</b></p>
+    <div class="final">
+      <strong>2213 ❤️</strong>
+      <span>FOREVER TOGETHER ♾️</span>
+      <p style="font-size:16px">कथा आपली, स्वप्नं आपली आणि साथही कायम आपलीच… ❤️</p>
+    </div>
+  </section>
+</div>
+<script>
+for(let i=0;i<14;i++){
+ const h=document.createElement('div');h.className='float';h.textContent='♥';
+ h.style.left=Math.random()*100+'vw';h.style.animationDelay=(Math.random()*8)+'s';
+ h.style.fontSize=(12+Math.random()*18)+'px';document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
